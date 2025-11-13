@@ -51,13 +51,13 @@ All operations happen instantly on the client side — no page reloads needed.
 
 1. **Clone this repository:**
     ```
-    git clone https://github.com/your-username/todo-list.git
+    git clone https://github.com/AljuSabu/Simple-ToDo-List.git
     ```
 
 2. **Open the folder:**
 
    ```bash
-   cd todo-list
+   cd Simple-ToDo-List
    ```
 3. **Run the app:**
 
@@ -71,7 +71,7 @@ All operations happen instantly on the client side — no page reloads needed.
 
 ![With_Tasks](./images/with%20task.png)
 
-[live@]()
+[live@](https://aljusabu.github.io/Simple-ToDo-List/)
 
 ---
 
