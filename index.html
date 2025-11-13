@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./script.js" defer></script>
+    <title>ToDo list</title>
+</head>
+<body>
+    <div class="h-screen flex justify-center items-center">
+        <div class="bg-stone-50 shadow-md shadow-black/50 rounded-2xl w-140 h-170 flex flex-col items-center gap-10 p-6 pt-14">
+            <p class="text-3xl font-bold text-teal-400">ToDo List</p>
+            <form class="border-b-3 border-teal-400 pb-3 text-xl">
+                <input id="input" type="text" class="focus:outline-none p-2 text-gray-500" placeholder="Enter the task" >
+                <button id="btn" type="submit" class="bg-teal-500 rounded-lg p-2 text-white ml-5">Enter</button>
+            </form>
+
+            <ul id="taskList" class="w-full flex flex-col items-center p-2 overflow-auto"><p class="text-2xl font-bold">Task List</p></ul>
+        </div>
+    </div>
+</body>
+</html>
