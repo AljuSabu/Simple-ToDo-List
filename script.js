@@ -20,12 +20,12 @@ btn.addEventListener("click",(event)=>{
     //Update button
     const updateButton = document.createElement("button")
     updateButton.textContent = "Update"
-    updateButton.classList.add("flex","justify-center","items-center","p-2","text-white","bg-blue-500","text-md","mr-5","rounded-xl")
+    updateButton.classList.add("flex","justify-center","items-center","p-2","text-white","bg-blue-500","text-base","mr-5","rounded-xl")
 
     //Delete button
     const delButton = document.createElement("button")
     delButton.textContent = "Delete"
-    delButton.classList.add("flex","justify-center","items-center","p-2","text-white","bg-red-500","text-md","rounded-xl")
+    delButton.classList.add("flex","justify-center","items-center","p-2","text-white","bg-red-500","text-base","rounded-xl")
 
     const divForBtn = document.createElement("div")
     divForBtn.classList.add("flex")
